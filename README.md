@@ -1,5 +1,3 @@
-## Confidential Page
-
 # Confidential Page
 
 A small front-end practice project: a confidential/document-style page built with HTML and CSS.
